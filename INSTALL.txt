@@ -1,0 +1,47 @@
+PROTEUS: NewImages jury build
+Doug Goldstein. For Meta Quest 3 or 3S, on its own: no computer, cable or
+network is needed once it is installed.
+
+INSTALL
+1. The headset must be in developer mode (Meta Horizon phone app: your headset,
+   Headset settings, Developer mode). Join it to a computer by USB and allow
+   USB debugging in the headset.
+2. SideQuest: "Install APK file from folder", and choose the .apk.
+   Or Meta Quest Developer Hub: Device Manager, and drag the .apk onto it.
+3. In the headset: Settings, Movement tracking, turn on Hand and body tracking.
+4. Open Proteus from the Library, under Unknown Sources.
+
+BEFORE YOU BEGIN
+Sit on an ordinary chair, no arms if you can, with space for both arms to
+stretch out, in a well-lit room. Put the controllers down: Proteus uses your
+bare hands. Sound on, or headphones. If the headset asks for the microphone,
+body tracking or spatial data, please allow them. Proteus sends nothing anywhere
+and keeps no sound. You can refuse and still play.
+
+CHOOSE A PIECE
+Push a card with your fingertip, then push "Hold to begin" and keep your
+finger there until the ring fills. There are two pages: "Next" is below the
+cards. Then follow the voice. If you are not sure what to do, wait: the piece
+moves on by itself. When it ends, the menu comes back by itself.
+
+TO STOP AT ANY TIME
+Make a peace sign with both hands and hold it. Your room comes back, and then
+the menu.
+
+WHAT TO DO WITH YOUR BODY
+Food Chain      Close your left hand and hold it to begin. Your hands become
+                fish: keep them up in front of you where you can see them.
+Nocturne        Your arms are an owl's wings: hold them wide, beat them down
+                to fly, bring your hands together to drop on a mouse.
+                Then climb hand over hand, and click your tongue as a bat.
+Meadow          Close your left hand and hold it to begin. As an ant, reach up
+                and pull down, one hand then the other. Later, shake both hands
+                like wings to fly.
+Arachne         Close your left hand and hold it to begin. Your right hand
+                becomes a spider: pinch, and draw your hand away to spin silk.
+The Pond Suite  A frog, a snake, a swan. Pull with your arms to swim; turn your
+                head to steer; as the swan, your arms are your wings.
+Pastoral        Rock forward and back in your chair: that is your gallop. Turn
+                your head to steer. With wings, hold out your arms and beat
+                them. If the voice names a bar, hold your hands out as if you
+                had one.
